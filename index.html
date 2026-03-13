@@ -1,0 +1,1945 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>نور | مرافق إسلامي</title>
+
+<!-- PWA Core -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#050708">
+
+<!-- iOS PWA -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="نور">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="apple-touch-startup-image" href="icon-512.png">
+
+<!-- SEO & Sharing -->
+<meta name="description" content="مرافقك الإسلامي اليومي — أوقات الصلاة، القرآن الكريم، الذكر اليومي">
+<meta property="og:title" content="نور | مرافق إسلامي">
+<meta property="og:description" content="أوقات الصلاة · القرآن الكريم · الذكر اليومي">
+<meta property="og:image" content="icon-512.png">
+<meta property="og:type" content="website">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Cinzel:wght@400;500;600&family=Amiri+Quran&family=Scheherazade+New:wght@400;500;700&family=Cormorant:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════
+   NOOR — ULTRA LUXURY ISLAMIC COMPANION
+   Direction: Opulent dark gold & marble
+   ═══════════════════════════════════════════════════ */
+:root {
+  --void:       #050708;
+  --obsidian:   #080c0a;
+  --onyx:       #0d1210;
+  --slab:       #111917;
+  --panel:      #151e1a;
+  --panel2:     #1a2520;
+  --gold-deep:  #7a5a28;
+  --gold:       #b8913a;
+  --gold-mid:   #d4a84b;
+  --gold-bright:#e8c46a;
+  --gold-pale:  #f5dfa0;
+  --gold-glow:  rgba(212,168,75,0.15);
+  --gold-trace: rgba(212,168,75,0.06);
+  --cream:      #f0e6ce;
+  --ivory:      #e8dcc8;
+  --warm:       #c8bca8;
+  --stone:      #8a7d6a;
+  --dim:        #4a4038;
+  --border:     rgba(212,168,75,0.14);
+  --border-hi:  rgba(212,168,75,0.42);
+  --border-lo:  rgba(212,168,75,0.07);
+  --emerald:    #1a4a32;
+  --em2:        #24673f;
+  --em3:        #4a9e6a;
+  --em4:        #80c4a0;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--void);
+  color: var(--ivory);
+  font-family: 'Cormorant Garamond', serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  cursor: default;
+}
+
+/* ── MARBLE CANVAS ─────────────────────────────────────── */
+#canvas {
+  position: fixed; inset: 0; z-index: 0;
+  pointer-events: none;
+}
+
+/* ── AMBIENT LIGHT ─────────────────────────────────────── */
+#ambient {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(180,130,40,0.12) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 60% at -10% 60%, rgba(26,74,50,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse 40% 40% at 110% 80%, rgba(180,130,40,0.06) 0%, transparent 50%);
+}
+
+/* ── GRAIN OVERLAY ─────────────────────────────────────── */
+#grain {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+/* ── GEOMETRIC LATTICE ─────────────────────────────────── */
+#lattice {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  opacity: 0.018;
+}
+
+/* ── APP WRAPPER ───────────────────────────────────────── */
+.app {
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 0 18px 110px;
+  position: relative; z-index: 1;
+}
+
+/* ══════════════════════════════════════
+   HEADER — The Crown
+   ══════════════════════════════════════ */
+.header {
+  text-align: center;
+  padding: 52px 0 28px;
+  position: relative;
+}
+
+.bsm {
+  font-family: 'Amiri Quran', serif;
+  font-size: 17px;
+  color: var(--gold-mid);
+  opacity: 0.6;
+  letter-spacing: 1.5px;
+  display: block;
+  margin-bottom: 28px;
+  animation: fadeDown 1.2s ease both;
+}
+
+/* The medallion */
+.medallion {
+  width: 110px; height: 110px;
+  margin: 0 auto 20px;
+  position: relative;
+  animation: fadeUp 1s ease 0.2s both;
+}
+
+.medallion-outer {
+  width: 100%; height: 100%;
+  border-radius: 50%;
+  border: 1px solid var(--border-hi);
+  display: flex; align-items: center; justify-content: center;
+  position: relative;
+  box-shadow:
+    0 0 60px rgba(212,168,75,0.12),
+    0 0 120px rgba(212,168,75,0.06),
+    inset 0 0 40px rgba(212,168,75,0.04);
+}
+
+.medallion-outer::before {
+  content: '';
+  position: absolute; inset: 6px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+}
+
+.medallion-outer::after {
+  content: '';
+  position: absolute; inset: -12px;
+  border-radius: 50%;
+  border: 1px solid var(--border-lo);
+}
+
+/* 8-pointed star decorations on the outer ring */
+.medallion-dot {
+  position: absolute;
+  width: 4px; height: 4px;
+  background: var(--gold-mid);
+  border-radius: 50%;
+  box-shadow: 0 0 6px var(--gold);
+}
+
+.medallion-inner {
+  width: 74px; height: 74px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #1e2820, #0d1210);
+  border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  position: relative;
+  box-shadow: inset 0 2px 8px rgba(0,0,0,0.6);
+}
+
+.brand-noor {
+  font-family: 'Scheherazade New', serif;
+  font-size: 38px;
+  font-weight: 700;
+  color: var(--gold-bright);
+  text-shadow:
+    0 0 30px rgba(232,196,106,0.5),
+    0 0 60px rgba(212,168,75,0.3);
+  line-height: 1;
+  position: relative; z-index: 1;
+}
+
+.brand-title {
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  letter-spacing: 7px;
+  color: var(--stone);
+  text-transform: uppercase;
+  margin-top: 2px;
+  animation: fadeUp 1s ease 0.4s both;
+}
+
+.header-ornament {
+  display: flex; align-items: center; gap: 12px;
+  margin: 20px 0 0;
+  animation: fadeUp 1s ease 0.6s both;
+}
+.header-ornament::before, .header-ornament::after {
+  content: '';
+  flex: 1; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-hi), transparent);
+}
+.orn-symbol {
+  color: var(--gold-mid); font-size: 13px; opacity: 0.7;
+  letter-spacing: 8px;
+}
+
+@keyframes spinSlow { to { transform: rotate(360deg); } }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ══════════════════════════════════════
+   TIME STRIP
+   ══════════════════════════════════════ */
+.time-strip {
+  background: linear-gradient(135deg, #0f1a15, #0c1410);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 18px 22px;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  animation: fadeUp 1s ease 0.5s both;
+}
+
+.time-strip::before {
+  content: '';
+  position: absolute; top: 0; left: 15%; right: 15%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-mid), transparent);
+  opacity: 0.4;
+}
+
+.time-strip::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(212,168,75,0.04) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.hijri-block { }
+
+.hijri-main {
+  font-family: 'Scheherazade New', serif;
+  font-size: 18px;
+  color: var(--gold-bright);
+  line-height: 1.2;
+}
+
+.hijri-day {
+  font-family: 'Cinzel', serif;
+  font-size: 8px;
+  letter-spacing: 3px;
+  color: var(--stone);
+  text-transform: uppercase;
+  margin-top: 3px;
+}
+
+.clock-block { text-align: left; direction: ltr; }
+
+.clock-main {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  font-weight: 300;
+  color: var(--cream);
+  letter-spacing: 2px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.clock-date {
+  font-family: 'Cinzel', serif;
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: var(--stone);
+  margin-top: 4px;
+}
+
+/* ══════════════════════════════════════
+   NEXT PRAYER — The Hero
+   ══════════════════════════════════════ */
+.next-hero {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  margin-bottom: 18px;
+  animation: fadeUp 1s ease 0.6s both;
+  background: linear-gradient(145deg, #112018 0%, #0a1610 40%, #0d1a14 100%);
+  border: 1px solid var(--border-hi);
+}
+
+.next-glow-top {
+  position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent 5%, var(--gold-mid) 30%, var(--gold-bright) 50%, var(--gold-mid) 70%, transparent 95%);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.next-glow-orb {
+  position: absolute; top: -60px; right: -40px;
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212,168,75,0.08) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+/* Top row: label left, prayer time right */
+.next-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 22px 24px 0;
+  direction: ltr;
+}
+
+.next-label {
+  font-family: 'Cinzel', serif;
+  font-size: 8px;
+  letter-spacing: 5px;
+  color: var(--em4);
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.next-time-block {
+  text-align: right;
+  direction: ltr;
+}
+
+.next-time-val {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 300;
+  color: var(--gold-bright);
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.next-time-sub {
+  font-family: 'Cinzel', serif;
+  font-size: 7px;
+  letter-spacing: 2px;
+  color: var(--stone);
+  margin-top: 3px;
+  text-transform: uppercase;
+}
+
+/* Middle: big prayer name */
+.next-name-row {
+  padding: 10px 24px 6px;
+  direction: rtl;
+}
+
+.next-prayer-name {
+  font-family: 'Scheherazade New', serif;
+  font-size: 52px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+  text-shadow: 0 2px 20px rgba(255,255,255,0.1);
+}
+
+/* Bottom row: countdown left, adhan button right */
+.next-bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 24px 20px;
+  direction: ltr;
+}
+
+.next-countdown {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  font-style: italic;
+  color: var(--em4);
+  opacity: 0.85;
+}
+
+.adhan-toggle {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 40px;
+  padding: 6px 14px;
+  color: rgba(255,255,255,0.45);
+  font-family: 'Cinzel', serif;
+  font-size: 8px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  direction: ltr;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.adhan-toggle.on {
+  background: rgba(26,74,50,0.5);
+  border-color: var(--em3);
+  color: var(--em4);
+}
+
+/* ══════════════════════════════════════
+   SECTION LABEL
+   ══════════════════════════════════════ */
+.sec {
+  font-family: 'Cinzel', serif;
+  font-size: 8px;
+  letter-spacing: 4px;
+  color: var(--dim);
+  text-transform: uppercase;
+  direction: ltr;
+  margin-bottom: 12px;
+  display: flex; align-items: center; gap: 12px;
+}
+.sec::after {
+  content: ''; flex: 1; height: 1px;
+  background: linear-gradient(90deg, var(--border), transparent);
+}
+
+/* ══════════════════════════════════════
+   PRAYER LIST
+   ══════════════════════════════════════ */
+.prayer-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+  animation: fadeUp 1s ease 0.7s both;
+}
+
+.p-tile {
+  background: var(--panel);
+  border: 1px solid var(--border-lo);
+  border-radius: 16px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+  direction: rtl;
+}
+
+.p-tile::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% 0%, rgba(212,168,75,0.06) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.p-tile:hover::before { opacity: 1; }
+.p-tile:active { transform: scale(0.98); }
+
+.p-tile.current {
+  border-color: var(--border-hi);
+  background: linear-gradient(145deg, #1c1a08, #151207);
+  box-shadow:
+    0 0 0 1px rgba(212,168,75,0.1),
+    0 4px 20px rgba(212,168,75,0.08),
+    inset 0 1px 0 rgba(212,168,75,0.15);
+}
+
+.p-tile.current::after {
+  content: '';
+  position: absolute; top: 0; left: 10%; right: 10%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-bright), transparent);
+}
+
+.p-tile.prayed {
+  opacity: 0.35;
+  border-color: transparent;
+}
+
+.p-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+  min-width: 0;
+}
+
+.p-check {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--em3);
+  background: rgba(74,158,106,0.15);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--em3);
+  font-size: 10px;
+  font-family: 'Cinzel', serif;
+  flex-shrink: 0;
+}
+
+.p-dot {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.p-tile.current .p-dot {
+  border-color: var(--gold-mid);
+  background: rgba(212,168,75,0.1);
+  box-shadow: 0 0 8px rgba(212,168,75,0.2);
+}
+
+.p-name {
+  font-family: 'Scheherazade New', serif;
+  font-size: 24px;
+  color: var(--ivory);
+  transition: color 0.2s;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.p-tile.current .p-name { color: var(--gold-pale); }
+.p-tile.prayed .p-name { text-decoration: line-through; text-decoration-color: var(--em3); }
+
+.p-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  direction: ltr;
+  flex-shrink: 0;
+  min-width: 72px;
+}
+
+.p-time {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--stone);
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+.p-tile.current .p-time { color: var(--gold-mid); }
+
+.p-tag {
+  font-family: 'Cinzel', serif;
+  font-size: 7px;
+  letter-spacing: 2px;
+  color: var(--dim);
+  text-transform: uppercase;
+}
+.p-tile.current .p-tag { color: var(--gold-deep); }
+
+/* ══════════════════════════════════════
+   AYAH — The Verse
+   ══════════════════════════════════════ */
+.ayah-sanctum {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 30px 26px 26px;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  animation: fadeUp 1s ease 0.75s both;
+}
+
+.ayah-sanctum::before {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 100% 60% at 50% 0%, rgba(212,168,75,0.05) 0%, transparent 55%),
+    radial-gradient(ellipse 60% 40% at 50% 100%, rgba(212,168,75,0.03) 0%, transparent 50%);
+}
+
+.ayah-top-line {
+  position: absolute; top: 0; left: 8%; right: 8%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-mid), transparent);
+  opacity: 0.35;
+}
+
+.ayah-corner {
+  position: absolute;
+  width: 24px; height: 24px;
+  border-color: var(--gold-mid);
+  border-style: solid;
+  opacity: 0.25;
+}
+.ayah-corner.tl { top: 10px; right: 10px; border-width: 1px 0 0 1px; }
+.ayah-corner.tr { top: 10px; left: 10px; border-width: 1px 1px 0 0; }
+.ayah-corner.bl { bottom: 10px; right: 10px; border-width: 0 0 1px 1px; }
+.ayah-corner.br { bottom: 10px; left: 10px; border-width: 0 1px 1px 0; }
+
+.ayah-label {
+  font-family: 'Cinzel', serif;
+  font-size: 7px;
+  letter-spacing: 5px;
+  color: var(--gold-mid);
+  text-transform: uppercase;
+  direction: ltr;
+  margin-bottom: 18px;
+  opacity: 0.6;
+}
+
+.ayah-orn {
+  color: var(--gold-mid);
+  font-size: 11px;
+  opacity: 0.4;
+  letter-spacing: 10px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.ayah-verse {
+  font-family: 'Amiri Quran', serif;
+  font-size: 22px;
+  color: var(--cream);
+  line-height: 2.4;
+  margin-bottom: 16px;
+  position: relative; z-index: 1;
+}
+
+.ayah-ref {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--stone);
+  direction: ltr;
+  letter-spacing: 1px;
+}
+
+/* ══════════════════════════════════════
+   QURAN PROGRESS
+   ══════════════════════════════════════ */
+.quran-chamber {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  animation: fadeUp 1s ease 0.8s both;
+}
+
+.quran-chamber::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse 80% 50% at 0% 50%, rgba(26,74,50,0.08) 0%, transparent 50%);
+}
+
+.q-header {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  margin-bottom: 20px;
+  position: relative; z-index: 1;
+}
+
+.q-title {
+  font-family: 'Scheherazade New', serif;
+  font-size: 28px;
+  color: var(--gold-bright);
+  line-height: 1;
+}
+
+.q-sub {
+  font-family: 'Cinzel', serif;
+  font-size: 7px;
+  letter-spacing: 3px;
+  color: var(--stone);
+  margin-top: 5px;
+  text-transform: uppercase;
+}
+
+.streak-gem {
+  background: linear-gradient(135deg, #1a1206, #120e04);
+  border: 1px solid rgba(212,168,75,0.3);
+  border-radius: 30px;
+  padding: 6px 16px;
+  display: flex; align-items: center; gap: 6px;
+  direction: ltr;
+}
+
+.streak-fire { font-size: 14px; }
+
+.streak-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  color: var(--gold-bright);
+  font-weight: 300;
+  line-height: 1;
+}
+
+.streak-label {
+  font-family: 'Cinzel', serif;
+  font-size: 7px;
+  color: var(--stone);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 1px;
+}
+
+.q-current {
+  background: linear-gradient(135deg, #101a14, #0c1510);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  display: flex; align-items: center; gap: 16px;
+  position: relative; z-index: 1;
+}
+
+.q-icon-wrap {
+  width: 46px; height: 46px; flex-shrink: 0;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--emerald), #0d2a1a);
+  border: 1px solid rgba(74,158,106,0.25);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+  position: relative;
+  overflow: hidden;
+}
+
+.q-icon-wrap::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(74,158,106,0.5), transparent);
+}
+
+.q-surah-name {
+  font-family: 'Scheherazade New', serif;
+  font-size: 22px;
+  color: var(--ivory);
+  margin-bottom: 3px;
+  line-height: 1;
+}
+
+.q-meta {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--stone);
+  direction: ltr;
+}
+
+/* Progress bar — luxury version */
+.q-progress-area {
+  position: relative; z-index: 1;
+  margin-bottom: 8px;
+}
+
+.q-bar-labels {
+  display: flex; justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.q-bar-label {
+  font-family: 'Cinzel', serif;
+  font-size: 7px;
+  letter-spacing: 2px;
+  color: var(--stone);
+  direction: ltr;
+  text-transform: uppercase;
+}
+
+.q-bar-pct {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px;
+  color: var(--gold-mid);
+  direction: ltr;
+  font-style: italic;
+}
+
+.q-bar-track {
+  height: 3px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.q-bar-track::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg,
+    transparent 0%,
+    rgba(212,168,75,0.06) 50%,
+    transparent 100%
+  );
+}
+
+.q-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg,
+    var(--gold-deep),
+    var(--gold),
+    var(--gold-bright),
+    var(--gold-pale)
+  );
+  border-radius: 3px;
+  transition: width 1.2s cubic-bezier(0.4,0,0.2,1);
+  position: relative;
+}
+
+.q-bar-fill::after {
+  content: '';
+  position: absolute; right: -1px; top: -2px;
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--gold-pale);
+  box-shadow: 0 0 8px var(--gold-bright);
+}
+
+.q-btns {
+  display: flex; gap: 10px;
+  position: relative; z-index: 1;
+}
+
+.btn-gold {
+  flex: 1;
+  background: linear-gradient(135deg, #2a1e08, #1a1205);
+  border: 1px solid var(--border-hi);
+  border-radius: 14px;
+  padding: 14px;
+  color: var(--gold-pale);
+  font-family: 'Scheherazade New', serif;
+  font-size: 17px;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-gold::before {
+  content: '';
+  position: absolute; top: 0; left: 15%; right: 15%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-mid), transparent);
+  opacity: 0.5;
+}
+
+.btn-gold:hover {
+  background: linear-gradient(135deg, #36260a, #221808);
+  box-shadow: 0 4px 20px rgba(212,168,75,0.15);
+  transform: translateY(-1px);
+}
+.btn-gold:active { transform: scale(0.97); }
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 20px;
+  color: var(--stone);
+  font-family: 'Cinzel', serif;
+  font-size: 8px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s;
+  direction: ltr;
+}
+.btn-ghost:hover { border-color: var(--border-hi); color: var(--gold-mid); }
+
+/* ══════════════════════════════════════
+   DHIKR COUNTER
+   ══════════════════════════════════════ */
+.dhikr-hall {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 20px;
+  animation: fadeUp 1s ease 0.85s both;
+}
+
+.dhikr-items { display: flex; flex-direction: column; gap: 10px; }
+
+.dhikr-tile {
+  background: var(--panel2);
+  border: 1px solid transparent;
+  border-radius: 16px;
+  padding: 15px 18px;
+  display: flex; align-items: center; justify-content: space-between;
+  transition: all 0.25s;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.dhikr-tile::before {
+  content: '';
+  position: absolute; left: 0; top: 15%; bottom: 15%;
+  width: 2px;
+  background: var(--gold-deep);
+  border-radius: 2px;
+  transition: background 0.3s;
+}
+
+.dhikr-tile.done::before { background: var(--gold-bright); }
+.dhikr-tile.done {
+  border-color: rgba(212,168,75,0.15);
+  background: linear-gradient(135deg, #1a1a08, #141208);
+}
+
+.dhikr-left { flex: 1; }
+
+.dhikr-arabic {
+  font-family: 'Scheherazade New', serif;
+  font-size: 20px;
+  color: var(--ivory);
+  margin-bottom: 6px;
+  transition: color 0.2s;
+}
+.dhikr-tile.done .dhikr-arabic { color: var(--gold-bright); }
+
+.dhikr-track {
+  width: 70px; height: 2px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.dhikr-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold-deep), var(--gold-mid));
+  border-radius: 2px;
+  transition: width 0.4s cubic-bezier(0.4,0,0.2,1);
+}
+.dhikr-tile.done .dhikr-fill {
+  background: linear-gradient(90deg, var(--gold), var(--gold-pale));
+}
+
+.dhikr-right {
+  display: flex; align-items: center; gap: 12px;
+  direction: ltr; flex-shrink: 0;
+}
+
+.dhikr-counter-wrap { text-align: center; min-width: 48px; }
+
+.dhikr-count {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 300;
+  color: var(--gold-bright);
+  line-height: 1;
+}
+.dhikr-tile.done .dhikr-count { color: var(--gold-pale); }
+
+.dhikr-max {
+  font-family: 'Cinzel', serif;
+  font-size: 7px;
+  letter-spacing: 1px;
+  color: var(--dim);
+}
+
+.dhikr-tap {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #1a2820, #101c14);
+  border: 1px solid rgba(74,158,106,0.3);
+  color: var(--em4);
+  font-size: 20px;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.15s;
+  flex-shrink: 0;
+  font-family: 'Cormorant Garamond', serif;
+}
+.dhikr-tap:active {
+  transform: scale(0.82);
+  background: var(--emerald);
+  box-shadow: 0 0 15px rgba(74,158,106,0.3);
+}
+.dhikr-tile.done .dhikr-tap {
+  background: linear-gradient(145deg, #1c1a06, #12100a);
+  border-color: rgba(212,168,75,0.4);
+  color: var(--gold-bright);
+}
+
+/* ══════════════════════════════════════
+   REMINDERS
+   ══════════════════════════════════════ */
+.reminder-hall {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 20px;
+  animation: fadeUp 1s ease 0.9s both;
+}
+
+.rem-items { display: flex; flex-direction: column; gap: 8px; }
+
+.rem-tile {
+  display: flex; align-items: center; gap: 14px;
+  padding: 14px 16px;
+  background: var(--panel2);
+  border-radius: 14px;
+  border: 1px solid transparent;
+  transition: all 0.2s;
+}
+
+.rem-icon-box {
+  width: 38px; height: 38px; flex-shrink: 0;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #101a14, #0c1510);
+  border: 1px solid var(--border-lo);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px;
+}
+
+.rem-label {
+  font-family: 'Amiri', serif;
+  font-size: 17px;
+  color: var(--ivory);
+  flex: 1;
+  line-height: 1;
+}
+
+.rem-time {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--dim);
+  direction: ltr;
+}
+
+.tog {
+  width: 40px; height: 22px;
+  border-radius: 22px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+  flex-shrink: 0;
+}
+.tog::after {
+  content: '';
+  position: absolute;
+  top: 3px; left: 3px;
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  background: var(--dim);
+  transition: all 0.3s cubic-bezier(0.34,1.56,0.64,1);
+}
+.tog.on {
+  background: linear-gradient(135deg, #2a1e06, #1c1404);
+  border-color: var(--gold-mid);
+}
+.tog.on::after {
+  left: 21px;
+  background: var(--gold-bright);
+  box-shadow: 0 0 8px rgba(232,196,106,0.5);
+}
+
+/* ══════════════════════════════════════
+   BOTTOM NAV — Floating Bar
+   ══════════════════════════════════════ */
+.nav-float {
+  position: fixed;
+  bottom: 20px; left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 36px);
+  max-width: 394px;
+  background: rgba(11,16,13,0.92);
+  backdrop-filter: blur(30px) saturate(1.5);
+  border: 1px solid var(--border-hi);
+  border-radius: 24px;
+  padding: 12px 20px 14px;
+  display: flex; justify-content: space-around;
+  z-index: 100;
+  box-shadow:
+    0 8px 40px rgba(0,0,0,0.7),
+    0 0 0 1px rgba(212,168,75,0.06),
+    inset 0 1px 0 rgba(212,168,75,0.1);
+}
+
+.nav-item {
+  display: flex; flex-direction: column;
+  align-items: center; gap: 5px;
+  cursor: pointer;
+  opacity: 0.35;
+  transition: all 0.2s;
+  padding: 4px 14px;
+  border-radius: 14px;
+}
+.nav-item.active {
+  opacity: 1;
+  background: rgba(212,168,75,0.07);
+}
+
+.nav-icon { font-size: 18px; line-height: 1; }
+
+.nav-lbl {
+  font-family: 'Cinzel', serif;
+  font-size: 6px;
+  letter-spacing: 2px;
+  color: var(--dim);
+  text-transform: uppercase;
+}
+.nav-item.active .nav-lbl { color: var(--gold-mid); }
+
+/* ══════════════════════════════════════
+   POPUP — Sheet
+   ══════════════════════════════════════ */
+.sheet-overlay {
+  display: none; position: fixed; inset: 0;
+  background: rgba(0,0,0,0.8);
+  backdrop-filter: blur(12px);
+  z-index: 200;
+  align-items: flex-end; justify-content: center;
+}
+.sheet-overlay.open { display: flex; }
+
+.sheet {
+  background: var(--slab);
+  border: 1px solid var(--border-hi);
+  border-bottom: none;
+  border-radius: 28px 28px 0 0;
+  width: 100%; max-width: 430px;
+  padding: 28px 26px 50px;
+  animation: sheetUp 0.36s cubic-bezier(0.34,1.2,0.64,1);
+  position: relative;
+  overflow: hidden;
+}
+
+.sheet::before {
+  content: '';
+  position: absolute; top: 0; left: 10%; right: 10%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-mid), transparent);
+  opacity: 0.5;
+}
+
+@keyframes sheetUp {
+  from { transform: translateY(100%); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+.sheet-handle {
+  width: 44px; height: 3px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 3px;
+  margin: 0 auto 24px;
+}
+
+.sheet-title {
+  font-family: 'Scheherazade New', serif;
+  font-size: 32px;
+  color: var(--gold-bright);
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.field-row { display: flex; gap: 12px; margin-bottom: 14px; }
+
+.field {
+  flex: 1; display: flex; flex-direction: column; gap: 6px;
+}
+
+.field label {
+  font-family: 'Cinzel', serif;
+  font-size: 7px; letter-spacing: 3px;
+  color: var(--stone);
+  text-transform: uppercase; direction: ltr;
+}
+
+.field input {
+  background: var(--panel2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 13px 16px;
+  color: var(--ivory);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px; font-weight: 300;
+  width: 100%; outline: none;
+  direction: ltr;
+  transition: border-color 0.2s;
+}
+.field input:focus { border-color: var(--border-hi); }
+
+.btn-submit {
+  width: 100%;
+  background: linear-gradient(135deg, #2a1e08, #1a1205);
+  border: 1px solid var(--border-hi);
+  border-radius: 16px;
+  padding: 16px;
+  color: var(--gold-pale);
+  font-family: 'Scheherazade New', serif;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.btn-submit::before {
+  content: '';
+  position: absolute; top: 0; left: 15%; right: 15%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-mid), transparent);
+  opacity: 0.5;
+}
+.btn-submit:hover {
+  background: linear-gradient(135deg, #362608, #221808);
+  box-shadow: 0 8px 30px rgba(212,168,75,0.18);
+  transform: translateY(-1px);
+}
+
+/* ══════════════════════════════════════
+   TOAST
+   ══════════════════════════════════════ */
+.toast-el {
+  position: fixed;
+  bottom: 100px; left: 50%;
+  transform: translateX(-50%);
+  background: var(--panel2);
+  border: 1px solid var(--border-hi);
+  border-radius: 60px;
+  padding: 13px 28px;
+  font-family: 'Scheherazade New', serif;
+  font-size: 17px;
+  color: var(--cream);
+  z-index: 999;
+  white-space: nowrap;
+  pointer-events: none;
+  animation: toastIn 0.35s cubic-bezier(0.34,1.56,0.64,1),
+             toastOut 0.3s ease 2.4s forwards;
+  box-shadow:
+    0 8px 40px rgba(0,0,0,0.6),
+    0 0 30px rgba(212,168,75,0.1);
+}
+
+@keyframes toastIn {
+  from { opacity:0; transform:translateX(-50%) translateY(14px) scale(0.92); }
+  to   { opacity:1; transform:translateX(-50%) translateY(0) scale(1); }
+}
+@keyframes toastOut {
+  to   { opacity:0; transform:translateX(-50%) translateY(-8px); }
+}
+
+/* ══════════════════════════════════════
+   SCROLLBAR
+   ══════════════════════════════════════ */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+
+@media (max-width: 440px) {
+  .nav-float { width: calc(100% - 28px); border-radius: 20px; }
+  .sheet { border-radius: 22px 22px 0 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- Background layers -->
+<canvas id="canvas"></canvas>
+<div id="ambient"></div>
+<div id="grain"></div>
+
+<!-- Geometric lattice SVG -->
+<svg id="lattice" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="islamic-geo" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M30 0 L60 30 L30 60 L0 30 Z" fill="none" stroke="#c9a96c" stroke-width="0.5"/>
+      <path d="M15 0 L45 0 L60 15 L60 45 L45 60 L15 60 L0 45 L0 15 Z" fill="none" stroke="#c9a96c" stroke-width="0.3"/>
+      <circle cx="30" cy="30" r="8" fill="none" stroke="#c9a96c" stroke-width="0.3"/>
+      <circle cx="0" cy="0" r="3" fill="none" stroke="#c9a96c" stroke-width="0.3"/>
+      <circle cx="60" cy="0" r="3" fill="none" stroke="#c9a96c" stroke-width="0.3"/>
+      <circle cx="0" cy="60" r="3" fill="none" stroke="#c9a96c" stroke-width="0.3"/>
+      <circle cx="60" cy="60" r="3" fill="none" stroke="#c9a96c" stroke-width="0.3"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#islamic-geo)"/>
+</svg>
+
+<div class="app">
+
+  <!-- ── PAGE: PRAYER ── -->
+  <div class="page" id="page-prayer">
+
+  <!-- ── HEADER ── -->
+  <div class="header">
+    <span class="bsm">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</span>
+
+    <div class="medallion">
+      <div class="medallion-outer">
+        <!-- 8 decorative dots at compass points -->
+        <div class="medallion-dot" style="top:-2px;left:50%;transform:translateX(-50%)"></div>
+        <div class="medallion-dot" style="bottom:-2px;left:50%;transform:translateX(-50%)"></div>
+        <div class="medallion-dot" style="right:-2px;top:50%;transform:translateY(-50%)"></div>
+        <div class="medallion-dot" style="left:-2px;top:50%;transform:translateY(-50%)"></div>
+        <div class="medallion-inner">
+          <div class="brand-noor">نور</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="brand-title">NOOR · ISLAMIC COMPANION</div>
+    <div class="header-ornament">
+      <span class="orn-symbol">✦ ❧ ✦</span>
+    </div>
+  </div>
+
+  <!-- ── TIME STRIP ── -->
+  <div class="time-strip">
+    <div class="hijri-block">
+      <div class="hijri-main" id="hijriDate">جارٍ التحميل…</div>
+      <div class="hijri-day" id="hijriDay">HIJRI DATE</div>
+    </div>
+    <div class="clock-block">
+      <div class="clock-main" id="clockEl">00:00:00</div>
+      <div class="clock-date" id="dateEl">—</div>
+    </div>
+  </div>
+
+  <!-- ── NEXT PRAYER HERO ── -->
+  <div class="next-hero">
+    <div class="next-glow-orb"></div>
+    <div class="next-glow-top"></div>
+
+    <!-- Row 1: label + time -->
+    <div class="next-top-row">
+      <div class="next-label">NEXT PRAYER</div>
+      <div class="next-time-block">
+        <div class="next-time-val" id="nextTimeVal">05:00</div>
+        <div class="next-time-sub">PRAYER TIME</div>
+      </div>
+    </div>
+
+    <!-- Row 2: big prayer name -->
+    <div class="next-name-row">
+      <div class="next-prayer-name" id="nextName">الفجر</div>
+    </div>
+
+    <!-- Row 3: countdown + adhan toggle -->
+    <div class="next-bottom-row">
+      <div class="next-countdown" id="nextCount">loading…</div>
+      <button class="adhan-toggle on" id="adhanBtn" onclick="toggleAdhan()">🔔 ADHAN ON</button>
+    </div>
+  </div>
+
+  <!-- ── PRAYER GRID ── -->
+  <div class="sec">PRAYER TIMES — BOU ARGOUB</div>
+  <div class="prayer-grid" id="prayerGrid"></div>
+
+  <!-- ── AYAH ── -->
+  <div class="ayah-sanctum">
+    <div class="ayah-top-line"></div>
+    <div class="ayah-corner tl"></div>
+    <div class="ayah-corner tr"></div>
+    <div class="ayah-corner bl"></div>
+    <div class="ayah-corner br"></div>
+    <div class="ayah-label">AYAH OF THE DAY</div>
+    <span class="ayah-orn">— ✦ —</span>
+    <div class="ayah-verse" id="ayahText"></div>
+    <div class="ayah-ref" id="ayahRef"></div>
+  </div>
+
+  </div><!-- end page-prayer -->
+
+  <!-- ── PAGE: QURAN ── -->
+  <div class="page" id="page-quran" style="display:none;">
+  <div style="height:28px"></div>
+
+  <!-- ── QURAN ── -->
+  <div class="quran-chamber">
+    <div class="q-header">
+      <div>
+        <div class="q-title">القرآن الكريم</div>
+        <div class="q-sub">QURAN PROGRESS</div>
+      </div>
+      <div class="streak-gem">
+        <span class="streak-fire">🔥</span>
+        <div>
+          <div class="streak-num" id="streakNum">0</div>
+          <div class="streak-label">DAYS</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-current">
+      <div class="q-icon-wrap">📖</div>
+      <div>
+        <div class="q-surah-name" id="curSurah">البقرة</div>
+        <div class="q-meta" id="curMeta">Ayah 1 · Surah 2</div>
+      </div>
+    </div>
+
+    <div class="q-progress-area">
+      <div class="q-bar-labels">
+        <span class="q-bar-label">COMPLETION</span>
+        <span class="q-bar-pct" id="qPct">0.2%</span>
+      </div>
+      <div class="q-bar-track">
+        <div class="q-bar-fill" id="qFill" style="width:0.2%"></div>
+      </div>
+      <div class="q-bar-label" id="qPages" style="text-align:left;direction:ltr;">Page 1 of 604</div>
+    </div>
+
+    <div class="q-btns" style="margin-top:16px;">
+      <button class="btn-gold" onclick="markRead()">سجّل قراءة اليوم</button>
+      <button class="btn-ghost" onclick="openSheet()">تحديث</button>
+    </div>
+  </div>
+
+  </div><!-- end page-quran -->
+
+  <!-- ── PAGE: DHIKR ── -->
+  <div class="page" id="page-dhikr" style="display:none;">
+  <div style="height:28px"></div>
+
+  <!-- ── DHIKR ── -->
+  <div class="dhikr-hall">
+    <div class="sec" style="margin-bottom:16px;">DAILY DHIKR</div>
+    <div class="dhikr-items" id="dhikrList"></div>
+    <button class="btn-ghost" style="width:100%;margin-top:14px;text-align:center;" onclick="resetDhikr()">
+      RESET ALL
+    </button>
+  </div>
+
+  </div><!-- end page-dhikr -->
+
+  <!-- ── PAGE: REMINDERS ── -->
+  <div class="page" id="page-remind" style="display:none;">
+  <div style="height:28px"></div>
+
+  <!-- ── REMINDERS ── -->
+  <div class="reminder-hall">
+    <div class="sec" style="margin-bottom:16px;">REMINDERS</div>
+    <div class="rem-items" id="remList"></div>
+  </div><!-- end reminder-hall -->
+  </div><!-- end page-remind -->
+
+</div><!-- end app -->
+
+<!-- FLOATING NAV -->
+<div class="nav-float">
+  <div class="nav-item active" id="nav-prayer" onclick="switchTab('prayer')">
+    <div class="nav-icon">🕌</div>
+    <div class="nav-lbl">PRAYER</div>
+  </div>
+  <div class="nav-item" id="nav-quran" onclick="switchTab('quran')">
+    <div class="nav-icon">📖</div>
+    <div class="nav-lbl">QURAN</div>
+  </div>
+  <div class="nav-item" id="nav-dhikr" onclick="switchTab('dhikr')">
+    <div class="nav-icon">📿</div>
+    <div class="nav-lbl">DHIKR</div>
+  </div>
+  <div class="nav-item" id="nav-remind" onclick="switchTab('remind')">
+    <div class="nav-icon">🔔</div>
+    <div class="nav-lbl">REMIND</div>
+  </div>
+</div>
+
+<!-- QURAN UPDATE SHEET -->
+<div class="sheet-overlay" id="sheetOverlay" onclick="if(event.target===this)closeSheet()">
+  <div class="sheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-title">تحديث القراءة</div>
+    <div class="field-row">
+      <div class="field">
+        <label>SURAH NO.</label>
+        <input type="number" id="inSurah" min="1" max="114" placeholder="1–114">
+      </div>
+      <div class="field">
+        <label>AYAH NO.</label>
+        <input type="number" id="inAyah" min="1" placeholder="1...">
+      </div>
+    </div>
+    <div class="field">
+      <label>PAGE (1–604)</label>
+      <input type="number" id="inPage" min="1" max="604" placeholder="1–604">
+    </div>
+    <button class="btn-submit" onclick="saveQuran()">حفظ التقدم ✦</button>
+  </div>
+</div>
+
+<!-- ══════════════════════ MARBLE CANVAS SCRIPT ══════════════════════ -->
+<script>
+(function initMarble() {
+  const canvas = document.getElementById('canvas');
+  const ctx = canvas.getContext('2d');
+  let W, H;
+
+  function resize() {
+    W = canvas.width  = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+    draw();
+  }
+
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+
+    // Deep marble veins
+    for (let i = 0; i < 6; i++) {
+      const x0 = Math.random() * W;
+      const y0 = Math.random() * H * 0.6;
+      const cp1x = x0 + (Math.random()-0.5)*300;
+      const cp1y = y0 + Math.random()*200;
+      const cp2x = cp1x + (Math.random()-0.5)*300;
+      const cp2y = cp1y + Math.random()*200;
+      const x1 = cp2x + (Math.random()-0.5)*200;
+      const y1 = H;
+
+      const grad = ctx.createLinearGradient(x0, y0, x1, y1);
+      grad.addColorStop(0,   'rgba(180,130,50,0)');
+      grad.addColorStop(0.3, `rgba(180,130,50,${0.03 + Math.random()*0.03})`);
+      grad.addColorStop(0.7, `rgba(180,130,50,${0.02 + Math.random()*0.02})`);
+      grad.addColorStop(1,   'rgba(180,130,50,0)');
+
+      ctx.beginPath();
+      ctx.moveTo(x0, y0);
+      ctx.bezierCurveTo(cp1x, cp1y, cp2x, cp2y, x1, y1);
+      ctx.strokeStyle = grad;
+      ctx.lineWidth = 1 + Math.random() * 1.5;
+      ctx.stroke();
+    }
+  }
+
+  window.addEventListener('resize', resize);
+  resize();
+})();
+</script>
+
+<!-- ══════════════════════ APP LOGIC ══════════════════════ -->
+<script>
+// ── DATA ──────────────────────────────────────────────────────────────
+const SURAHS = [
+  {n:'الفاتحة',a:7},{n:'البقرة',a:286},{n:'آل عمران',a:200},{n:'النساء',a:176},
+  {n:'المائدة',a:120},{n:'الأنعام',a:165},{n:'الأعراف',a:206},{n:'الأنفال',a:75},
+  {n:'التوبة',a:129},{n:'يونس',a:109},{n:'هود',a:123},{n:'يوسف',a:111},
+  {n:'الرعد',a:43},{n:'إبراهيم',a:52},{n:'الحجر',a:99},{n:'النحل',a:128},
+  {n:'الإسراء',a:111},{n:'الكهف',a:110},{n:'مريم',a:98},{n:'طه',a:135},
+  {n:'الأنبياء',a:112},{n:'الحج',a:78},{n:'المؤمنون',a:118},{n:'النور',a:64},
+  {n:'الفرقان',a:77},{n:'الشعراء',a:227},{n:'النمل',a:93},{n:'القصص',a:88},
+  {n:'العنكبوت',a:69},{n:'الروم',a:60},{n:'لقمان',a:34},{n:'السجدة',a:30},
+  {n:'الأحزاب',a:73},{n:'سبأ',a:54},{n:'فاطر',a:45},{n:'يس',a:83},
+  {n:'الصافات',a:182},{n:'ص',a:88},{n:'الزمر',a:75},{n:'غافر',a:85},
+  {n:'فصلت',a:54},{n:'الشورى',a:53},{n:'الزخرف',a:89},{n:'الدخان',a:59},
+  {n:'الجاثية',a:37},{n:'الأحقاف',a:35},{n:'محمد',a:38},{n:'الفتح',a:29},
+  {n:'الحجرات',a:18},{n:'ق',a:45},{n:'الذاريات',a:60},{n:'الطور',a:49},
+  {n:'النجم',a:62},{n:'القمر',a:55},{n:'الرحمن',a:78},{n:'الواقعة',a:96},
+  {n:'الحديد',a:29},{n:'المجادلة',a:22},{n:'الحشر',a:24},{n:'الممتحنة',a:13},
+  {n:'الصف',a:14},{n:'الجمعة',a:11},{n:'المنافقون',a:11},{n:'التغابن',a:18},
+  {n:'الطلاق',a:12},{n:'التحريم',a:12},{n:'الملك',a:30},{n:'القلم',a:52},
+  {n:'الحاقة',a:52},{n:'المعارج',a:44},{n:'نوح',a:28},{n:'الجن',a:28},
+  {n:'المزمل',a:20},{n:'المدثر',a:56},{n:'القيامة',a:40},{n:'الإنسان',a:31},
+  {n:'المرسلات',a:50},{n:'النبأ',a:40},{n:'النازعات',a:46},{n:'عبس',a:42},
+  {n:'التكوير',a:29},{n:'الانفطار',a:19},{n:'المطففين',a:36},{n:'الانشقاق',a:25},
+  {n:'البروج',a:22},{n:'الطارق',a:17},{n:'الأعلى',a:19},{n:'الغاشية',a:26},
+  {n:'الفجر',a:30},{n:'البلد',a:20},{n:'الشمس',a:15},{n:'الليل',a:21},
+  {n:'الضحى',a:11},{n:'الشرح',a:8},{n:'التين',a:8},{n:'العلق',a:19},
+  {n:'القدر',a:5},{n:'البينة',a:8},{n:'الزلزلة',a:8},{n:'العاديات',a:11},
+  {n:'القارعة',a:11},{n:'التكاثر',a:8},{n:'العصر',a:3},{n:'الهمزة',a:9},
+  {n:'الفيل',a:5},{n:'قريش',a:4},{n:'الماعون',a:7},{n:'الكوثر',a:3},
+  {n:'الكافرون',a:6},{n:'النصر',a:3},{n:'المسد',a:5},{n:'الإخلاص',a:4},
+  {n:'الفلق',a:5},{n:'الناس',a:6}
+];
+
+const AYAHS = [
+  {t:'﴿ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ﴾',          r:'الطلاق · 65:3'},
+  {t:'﴿ فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ﴾',                           r:'الشرح · 94:5'},
+  {t:'﴿ وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ﴾',                 r:'البقرة · 2:45'},
+  {t:'﴿ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ ﴾',                        r:'البقرة · 2:153'},
+  {t:'﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾',          r:'الرعد · 13:28'},
+  {t:'﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾',                            r:'طه · 20:114'},
+  {t:'﴿ فَاذْكُرُونِي أَذْكُرْكُمْ ﴾',                             r:'البقرة · 2:152'},
+  {t:'﴿ وَتَوَكَّلْ عَلَى اللَّهِ وَكَفَىٰ بِاللَّهِ وَكِيلًا ﴾', r:'النساء · 4:81'},
+  {t:'﴿ إِنَّ مَعَ الْعُسْرِ يُسْرًا ﴾',                           r:'الشرح · 94:6'},
+  {t:'﴿ وَبَشِّرِ الصَّابِرِينَ ﴾',                                 r:'البقرة · 2:155'},
+];
+
+const PRAYERS_BASE = {
+  Fajr:    {ar:'الفجر',   h:5,  m:0 },
+  Sunrise: {ar:'الشروق', h:6,  m:30},
+  Dhuhr:   {ar:'الظهر',  h:12, m:30},
+  Asr:     {ar:'العصر',  h:15, m:45},
+  Maghrib: {ar:'المغرب', h:18, m:15},
+  Isha:    {ar:'العشاء', h:19, m:45},
+};
+
+const DHIKR = [
+  {ar:'سبحان الله',       n:33,  k:'sub'},
+  {ar:'الحمد لله',        n:33,  k:'ham'},
+  {ar:'الله أكبر',        n:34,  k:'akb'},
+  {ar:'لا إله إلا الله',  n:100, k:'lai'},
+  {ar:'أستغفر الله',      n:100, k:'ast'},
+];
+
+const REMINDERS = [
+  {icon:'🌙', label:'قيام الليل',        time:'3:00 AM',  k:'qiyam'},
+  {icon:'🌅', label:'أذكار الصباح',      time:'6:30 AM',  k:'sabah'},
+  {icon:'🌆', label:'أذكار المساء',      time:'6:00 PM',  k:'masa'},
+  {icon:'📖', label:'ورد القرآن اليومي', time:'8:00 PM',  k:'quranR'},
+  {icon:'💤', label:'أذكار النوم',       time:'10:30 PM', k:'sleep'},
+];
+
+// ── STATE ──────────────────────────────────────────────────────────────
+let S;
+try { S = JSON.parse(localStorage.getItem('noor3') || '{}'); } catch { S = {}; }
+S.quran   = S.quran   || {surah:2, ayah:1, page:1};
+S.streak  = S.streak  || 0;
+S.lastRead= S.lastRead|| null;
+S.dhikr   = S.dhikr   || {};
+S.toggles = S.toggles || {};
+S.adhan   = S.adhan   !== undefined ? S.adhan : true;
+S.prayed  = S.prayed  || {};
+function save() { try { localStorage.setItem('noor3', JSON.stringify(S)); } catch {} }
+
+// ── PRAYER TIMES ──────────────────────────────────────────────────────
+function getPrayers() {
+  const mo = new Date().getMonth();
+  const off = [0,-10,-5,5,15,25,30,25,15,5,-5,-10][mo] || 0;
+  return Object.entries(PRAYERS_BASE).map(([key,v]) => {
+    let m = v.h*60 + v.m + off;
+    if (key === 'Maghrib') m += Math.round(off*1.5);
+    return {key, ar:v.ar, h:Math.floor(m/60)%24, m:m%60};
+  });
+}
+
+function renderPrayers() {
+  const prayers = getPrayers().filter(p=>p.key!=='Sunrise');
+  const now = new Date();
+  const nowM = now.getHours()*60 + now.getMinutes();
+  const tKey = now.toDateString();
+
+  let cur = -1;
+  for (let i = prayers.length-1; i >= 0; i--) {
+    if (nowM >= prayers[i].h*60 + prayers[i].m) { cur = i; break; }
+  }
+
+  document.getElementById('prayerGrid').innerHTML = prayers.map((p,i) => {
+    const hh = String(p.h).padStart(2,'0');
+    const mm = String(p.m).padStart(2,'0');
+    const isCur    = i === cur;
+    const isPrayed = S.prayed[tKey+p.key];
+    const indicator = isPrayed
+      ? `<div class="p-check">✓</div>`
+      : `<div class="p-dot"></div>`;
+    return `<div class="p-tile ${isCur?'current':''} ${isPrayed?'prayed':''}"
+                 onclick="markPrayed('${tKey+p.key}')">
+      <div class="p-left">
+        ${indicator}
+        <div class="p-name">${p.ar}</div>
+      </div>
+      <div class="p-right">
+        <div class="p-time">${hh}:${mm}</div>
+        <div class="p-tag">${isCur ? 'NOW' : ''}</div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function markPrayed(key) {
+  S.prayed[key] = true; save(); renderPrayers();
+}
+
+function updateNext(now) {
+  const prayers = getPrayers();
+  const nowM = now.getHours()*60 + now.getMinutes();
+  let next = prayers.find(p => p.h*60+p.m > nowM) || prayers[0];
+
+  document.getElementById('nextName').textContent = next.ar;
+  const hh = String(next.h).padStart(2,'0');
+  const mm = String(next.m).padStart(2,'0');
+  document.getElementById('nextTimeVal').textContent = `${hh}:${mm}`;
+
+  let diff = next.h*60+next.m - nowM;
+  if (diff < 0) diff += 1440;
+  const dh = Math.floor(diff/60), dm = diff%60;
+  document.getElementById('nextCount').textContent =
+    dh > 0 ? `in ${dh}h ${String(dm).padStart(2,'0')}min` : `in ${dm} min`;
+}
+
+// ── CLOCK ─────────────────────────────────────────────────────────────
+function tick() {
+  const now = new Date();
+  const p = n => String(n).padStart(2,'0');
+  document.getElementById('clockEl').textContent =
+    `${p(now.getHours())}:${p(now.getMinutes())}:${p(now.getSeconds())}`;
+  const days   = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  document.getElementById('dateEl').textContent =
+    `${days[now.getDay()].toUpperCase()}, ${now.getDate()} ${months[now.getMonth()].toUpperCase()} ${now.getFullYear()}`;
+  updateNext(now);
+  const tKey = now.toDateString();
+  if (S._day !== tKey) { S._day = tKey; save(); renderPrayers(); }
+}
+
+// ── HIJRI ─────────────────────────────────────────────────────────────
+async function loadHijri() {
+  try {
+    const d = new Date();
+    const r = await fetch(`https://api.aladhan.com/v1/gToH?date=${d.getDate()}-${d.getMonth()+1}-${d.getFullYear()}`);
+    const j = await r.json(), h = j.data.hijri;
+    document.getElementById('hijriDate').textContent = `${h.day} ${h.month.ar} ${h.year}`;
+    document.getElementById('hijriDay').textContent  = h.weekday.ar;
+  } catch {
+    document.getElementById('hijriDate').textContent = 'رمضان ١٤٤٦';
+  }
+}
+
+// ── AYAH ──────────────────────────────────────────────────────────────
+function loadAyah() {
+  const a = AYAHS[new Date().getDate() % AYAHS.length];
+  document.getElementById('ayahText').textContent = a.t;
+  document.getElementById('ayahRef').textContent  = a.r;
+}
+
+// ── QURAN ─────────────────────────────────────────────────────────────
+function renderQuran() {
+  const {surah, ayah, page} = S.quran;
+  const s = SURAHS[surah-1] || SURAHS[1];
+  document.getElementById('curSurah').textContent  = s.n;
+  document.getElementById('curMeta').textContent   = `Ayah ${ayah} of ${s.a} · Surah ${surah}`;
+  const pct = Math.min(page/604*100, 100);
+  document.getElementById('qFill').style.width     = pct.toFixed(2)+'%';
+  document.getElementById('qPct').textContent      = pct.toFixed(1)+'%';
+  document.getElementById('qPages').textContent    = `Page ${page} of 604`;
+  document.getElementById('streakNum').textContent = S.streak || 0;
+}
+
+function openSheet() {
+  document.getElementById('inSurah').value = S.quran.surah;
+  document.getElementById('inAyah').value  = S.quran.ayah;
+  document.getElementById('inPage').value  = S.quran.page;
+  document.getElementById('sheetOverlay').classList.add('open');
+}
+function closeSheet() {
+  document.getElementById('sheetOverlay').classList.remove('open');
+}
+function saveQuran() {
+  const su = Math.min(114, Math.max(1, parseInt(document.getElementById('inSurah').value)||1));
+  const ay = Math.max(1, parseInt(document.getElementById('inAyah').value)||1);
+  const pg = Math.min(604, Math.max(1, parseInt(document.getElementById('inPage').value)||1));
+  S.quran = {surah:su, ayah:ay, page:pg};
+  save(); renderQuran(); closeSheet();
+  toast('تم حفظ التقدم ✦');
+}
+function markRead() {
+  const today = new Date().toDateString();
+  if (S.lastRead !== today) {
+    const yesterday = new Date(Date.now()-86400000).toDateString();
+    S.streak = S.lastRead === yesterday ? (S.streak||0)+1 : 1;
+    S.lastRead = today;
+    save(); renderQuran();
+    toast('بارك الله فيك · قراءة اليوم مسجّلة 🌿');
+  } else {
+    toast('تم تسجيل قراءة اليوم بالفعل ✓');
+  }
+}
+
+// ── DHIKR ─────────────────────────────────────────────────────────────
+function renderDhikr() {
+  const dk = new Date().toDateString();
+  document.getElementById('dhikrList').innerHTML = DHIKR.map(d => {
+    const k   = dk+d.k;
+    const cnt = S.dhikr[k] || 0;
+    const done = cnt >= d.n;
+    const pct = Math.min(100, (cnt/d.n)*100);
+    return `<div class="dhikr-tile ${done?'done':''}">
+      <div class="dhikr-left">
+        <div class="dhikr-arabic">${d.ar}</div>
+        <div class="dhikr-track"><div class="dhikr-fill" style="width:${pct}%"></div></div>
+      </div>
+      <div class="dhikr-right">
+        <div class="dhikr-counter-wrap">
+          <div class="dhikr-count">${cnt}</div>
+          <div class="dhikr-max">/ ${d.n}</div>
+        </div>
+        <button class="dhikr-tap" onclick="tapDhikr('${d.k}',${d.n})">+</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function tapDhikr(key, target) {
+  const k = new Date().toDateString()+key;
+  const c = S.dhikr[k]||0;
+  if (c >= target) return;
+  S.dhikr[k] = c+1;
+  save(); renderDhikr();
+  if (S.dhikr[k] === target) toast('سبحان الله ✦ اكتمل الذكر');
+}
+
+function resetDhikr() {
+  const dk = new Date().toDateString();
+  DHIKR.forEach(d => delete S.dhikr[dk+d.k]);
+  save(); renderDhikr();
+}
+
+// ── REMINDERS ─────────────────────────────────────────────────────────
+function renderReminders() {
+  document.getElementById('remList').innerHTML = REMINDERS.map(r => {
+    const on = S.toggles[r.k] !== false;
+    return `<div class="rem-tile">
+      <div class="rem-icon-box">${r.icon}</div>
+      <div class="rem-label">${r.label}</div>
+      <div class="rem-time">${r.time}</div>
+      <div class="tog ${on?'on':'off'}" onclick="toggleRem('${r.k}')"></div>
+    </div>`;
+  }).join('');
+}
+function toggleRem(k) {
+  S.toggles[k] = !(S.toggles[k] !== false);
+  save(); renderReminders();
+}
+
+// ── ADHAN ─────────────────────────────────────────────────────────────
+function toggleAdhan() {
+  S.adhan = !S.adhan; save();
+  const b = document.getElementById('adhanBtn');
+  b.textContent = S.adhan ? '🔔 ADHAN ON' : '🔕 ADHAN OFF';
+  b.className = S.adhan ? 'adhan-toggle on' : 'adhan-toggle';
+}
+
+// ── TOAST ─────────────────────────────────────────────────────────────
+let _toast;
+function toast(msg) {
+  if (_toast) _toast.remove();
+  _toast = document.createElement('div');
+  _toast.className = 'toast-el';
+  _toast.textContent = msg;
+  document.body.appendChild(_toast);
+  setTimeout(() => { _toast && _toast.remove(); _toast = null; }, 2800);
+}
+
+// ── TAB NAVIGATION ────────────────────────────────────────
+const TABS = ['prayer','quran','dhikr','remind'];
+
+function switchTab(tab) {
+  // Hide all pages
+  TABS.forEach(t => {
+    const page = document.getElementById('page-'+t);
+    const nav  = document.getElementById('nav-'+t);
+    if (page) page.style.display = 'none';
+    if (nav)  nav.classList.remove('active');
+  });
+  // Show selected
+  const activePage = document.getElementById('page-'+tab);
+  const activeNav  = document.getElementById('nav-'+tab);
+  if (activePage) activePage.style.display = 'block';
+  if (activeNav)  activeNav.classList.add('active');
+  // Scroll to top
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+// ── INIT ──────────────────────────────────────────────────────────────
+loadHijri();
+loadAyah();
+renderPrayers();
+renderQuran();
+renderDhikr();
+renderReminders();
+tick();
+setInterval(tick, 1000);
+setInterval(renderPrayers, 60000);
+
+// Sync adhan button
+const ab = document.getElementById('adhanBtn');
+ab.textContent = S.adhan ? '🔔 ADHAN ON' : '🔕 ADHAN OFF';
+if (!S.adhan) ab.className = 'adhan-toggle';
+
+// ── SERVICE WORKER ─────────────────────────────────────────
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js')
+      .catch(err => console.log('SW failed:', err));
+  });
+}
+
+// ── PWA INSTALL PROMPT ─────────────────────────────────────
+let _installPrompt = null;
+
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault();
+  _installPrompt = e;
+  document.getElementById('installBanner').style.display = 'flex';
+});
+
+window.addEventListener('appinstalled', () => {
+  document.getElementById('installBanner').style.display = 'none';
+  toast('أهلاً بك في نور 🌙');
+});
+
+function installApp() {
+  if (!_installPrompt) return;
+  _installPrompt.prompt();
+  _installPrompt.userChoice.then(r => {
+    _installPrompt = null;
+    document.getElementById('installBanner').style.display = 'none';
+    if (r.outcome === 'accepted') toast('تم تثبيت نور على جهازك ✦');
+  });
+}
+</script>
+
+<!-- PWA INSTALL BANNER -->
+<div id="installBanner" style="
+  display:none; position:fixed;
+  bottom:90px; left:50%; transform:translateX(-50%);
+  width:calc(100% - 36px); max-width:394px;
+  background:#131d16;
+  border:1px solid rgba(212,168,75,0.4);
+  border-radius:20px; padding:14px 18px;
+  align-items:center; gap:14px; z-index:150;
+  box-shadow:0 8px 40px rgba(0,0,0,0.7), 0 0 24px rgba(212,168,75,0.08);
+">
+  <div style="font-size:26px;flex-shrink:0">🕌</div>
+  <div style="flex:1">
+    <div style="font-family:'Scheherazade New',serif;font-size:18px;color:#e8c46a;">ثبّت تطبيق نور</div>
+    <div style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:2px;color:#4a4038;margin-top:3px;direction:ltr;">INSTALL · WORKS OFFLINE</div>
+  </div>
+  <button onclick="installApp()" style="
+    background:linear-gradient(135deg,#1a4a32,#0d2518);
+    border:1px solid rgba(74,158,106,0.4);
+    border-radius:10px; padding:8px 18px;
+    color:#80c4a0; font-family:'Cinzel',serif;
+    font-size:8px; letter-spacing:2px;
+    cursor:pointer; white-space:nowrap;
+  ">INSTALL</button>
+  <button onclick="this.parentElement.style.display='none'" style="
+    background:none;border:none;color:#4a4038;
+    font-size:16px;cursor:pointer;flex-shrink:0;padding:4px;
+  ">✕</button>
+</div>
+
+</body>
+</html>
